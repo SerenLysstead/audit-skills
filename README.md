@@ -80,3 +80,10 @@
 - 如必须执行命令，只允许用于读取项目信息、搜索代码、运行只读测试或静态分析。
 - 不使用 --dangerously-skip-permissions，除非用户明确授权且环境隔离。
 ```
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=SerenLysstead/audit-skills)](https://github.com/SerenLysstead/audit-skills/graphs/contributors)
+## 📄 License
+MIT
