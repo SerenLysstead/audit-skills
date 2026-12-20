@@ -95,3 +95,11 @@ Pin specific tags to avoid unexpected breaking updates.
 Review image contents before running in production.
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## Important Notes
+This is a research prototype.
+Outputs may contain hallucinations or factual errors.
+Do not treat results as authoritative advice.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
