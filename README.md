@@ -87,3 +87,11 @@ Thanks to all people who contributed to this project!
 [![Contributors](https://contrib.rocks/image?repo=SerenLysstead/audit-skills)](https://github.com/SerenLysstead/audit-skills/graphs/contributors)
 ## 📄 License
 MIT
+
+
+## Docker Notes
+Images are automatically built via GitHub Actions.
+Pin specific tags to avoid unexpected breaking updates.
+Review image contents before running in production.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
